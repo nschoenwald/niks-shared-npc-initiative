@@ -1,5 +1,8 @@
 # Nik's Shared NPC Initiative
 
+[![Latest Downloads](https://img.shields.io/github/downloads/nschoenwald/niks-shared-npc-initiative/latest/module.zip?label=latest%20downloads)](https://github.com/nschoenwald/niks-shared-npc-initiative/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/nschoenwald/niks-shared-npc-initiative/module.zip?label=total%20downloads)](https://github.com/nschoenwald/niks-shared-npc-initiative/releases)
+
 A Foundry VTT module that ensures NPCs of the same type share the same initiative value in combat.
 
 Thanks to TPNils for his excellent work on the "Shared NPC Initiative" module, which was the basis for this module.

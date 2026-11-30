@@ -1,10 +1,10 @@
 {
   "id": "niks-shared-npc-initiative",
   "title": "Nik's Shared NPC initiative",
-  "version": "14.5.0",
+  "version": "14.5.1",
   "compatibility": {
     "minimum": "14",
-    "verified": "14",
+    "verified": "14.371",
     "maximum": "14"
   },
   "description": "Ensures NPCs of the same type share initiative in combat. Roll once, and all NPCs of that type get the same value.",

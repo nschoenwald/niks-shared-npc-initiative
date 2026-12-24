@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file.
 
+## [14.6.0] - 2026-12-24
+### Added
+- **Roll for the Whole Group**: Rolling initiative for one NPC now gives the result to every NPC of its group that has no initiative yet. Before, each of them had to be rolled to take over the value.
+
+### Changed
+- **Re-Rolling**: Re-rolling one NPC now gives the new result to its whole group. Typing a value into the combat tracker still changes only that one NPC.
+- **NPCs Joining Later**: If the members of a group have different values, new NPCs take the one most of the group has.
+- **Fewer Chat Messages**: NPCs that take over their group's initiative no longer post a chat message of their own.
+- **Midi QOL**: Re-rolling initiative every round now uses this module's groups as well.
+- **Compatibility**: Requires Foundry 14.371 and D&D 5e 6.1.2 or newer.
+
+### Fixed
+- Fixed advantage, disadvantage and other choices in the roll dialog sometimes being ignored before combat started, as well as changes to an NPC's initiative bonus.
+- Fixed re-rolling initiative doing nothing before combat started.
+- Fixed **Group NPCs By: Combatant name** not separating differently named tokens of the same actor.
+- Fixed the initiative message only going to the GM when a group was rolled together and its first NPC was hidden.
+- Fixed a failed roll blocking all further initiative rolls of that group.
+- Fixed NPCs sometimes taking over an initiative from a different combat.
+- Fixed Foundry's combatant groups being rolled separately for each member when **Group NPC Initiative** was switched off.
+
 ## [14.5.1] - 2026-11-30
 ### Changed
 - **Foundry 14.371**: Verified with Foundry 14.371. Nothing else changes.

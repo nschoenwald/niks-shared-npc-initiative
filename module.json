@@ -1,9 +1,9 @@
 {
   "id": "niks-shared-npc-initiative",
   "title": "Nik's Shared NPC initiative",
-  "version": "14.5.1",
+  "version": "14.6.0",
   "compatibility": {
-    "minimum": "14",
+    "minimum": "14.371",
     "verified": "14.371",
     "maximum": "14"
   },
@@ -54,8 +54,8 @@
         "id": "dnd5e",
         "type": "system",
         "compatibility": {
-          "minimum": "6.0.0",
-          "verified": "6.1.0"
+          "minimum": "6.1.2",
+          "verified": "6.1.2"
         }
       }
     ]

@@ -1,5 +1,8 @@
 export const MODULE = `niks-shared-npc-initiative`;
-export const ROLL_CACHE = Symbol('niks-shared-npc-initiative rollCache');
+/** On a Combat while it rolls: the Set of combatant ids that roll for their group. */
+export const ROLLING = Symbol(`${MODULE} rolling`);
+/** On a Combat: promise that resolves once its last requested roll is done. */
+export const ROLL_QUEUE = Symbol(`${MODULE} rollQueue`);
 
 /**
  * Settings read on hot paths, kept in sync by the settings' onChange handlers.
@@ -25,10 +28,11 @@ export function log(message, force = false) {
  * Wrap a method, through libWrapper when it is active, otherwise by replacing it directly.
  * @param {string} target - Path of the method from globalThis, e.g. "CONFIG.Combatant.documentClass.prototype.foo".
  * @param {(wrapped: Function, ...args: any[]) => any} wrapper - Called with the original method bound to `this`.
+ * @param {"WRAPPER"|"MIXED"|"OVERRIDE"} [type="MIXED"] - libWrapper type. An OVERRIDE gets the original method too.
  */
-export function wrapMethod(target, wrapper) {
+export function wrapMethod(target, wrapper, type = 'MIXED') {
   if (globalThis.libWrapper) {
-    libWrapper.register(MODULE, target, wrapper, 'MIXED');
+    libWrapper.register(MODULE, target, wrapper, type, { chain: true });
     return;
   }
   const path = target.split('.');

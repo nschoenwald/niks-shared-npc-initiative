@@ -1,7 +1,7 @@
 import { MODULE, log, cachedSettings } from './const.js';
-import { wrapInitiativeRoll } from './core.js';
+import { patchInitiative } from './core.js';
 import './ui.js';
-import { wrapGroupingKey } from './dnd5e.js';
+import './dnd5e.js';
 
 Hooks.once('init', () => {
   game.settings.register(MODULE, "debug", {
@@ -50,6 +50,5 @@ Hooks.once('init', () => {
     default: true
   });
 
-  wrapInitiativeRoll();
-  wrapGroupingKey();
+  patchInitiative();
 });
